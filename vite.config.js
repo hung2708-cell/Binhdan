@@ -6,5 +6,5 @@ import react from '@vitejs/plugin-react'
 // Nếu dùng tên miền riêng (pickleball1986.click) hoặc Vercel/Netlify, giữ nguyên './' hoặc '/'.
 export default defineConfig({
   plugins: [react()],
-  base: './',
+  base: './Binhdan',
 })
